@@ -1,5 +1,5 @@
 # Repository for Recipes 
 All the best recipes!
 
-##Chocolate Chip Cookies
-###Ingredients
+## Chocolate Chip Cookies
+### Ingredients
